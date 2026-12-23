@@ -1,88 +1,31 @@
 <!doctype html>
 <html lang="en-CA">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Meet Ioleia. An AI that gets to know you. Coming first to iPhone.">
-  <meta name="theme-color" content="#09092b">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src https://ymcj9la56g.execute-api.ca-central-1.amazonaws.com; form-action 'none'; base-uri 'none'; object-src 'none'">
-  <title>Ioleia — An AI that gets to know you</title>
-  <link rel="icon" href="./assets/ioleia-a2-1-header-ivory.png" type="image/png">
-  <link rel="stylesheet" href="./styles.css">
-  <meta name="referrer" content="no-referrer">
-  <script src="./signup-config.js" defer></script>
-  <script src="./site.js" defer></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c1020"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: 'self'; style-src 'self'; script-src 'self'; media-src 'self'; connect-src https://ymcj9la56g.execute-api.ca-central-1.amazonaws.com; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="description" content="Meet Ioleia, an AI companion being created to make you feel understood. Coming first to iPhone."><link rel="icon" href="./assets/ioleia-a2-1-header-ivory.png" type="image/png"><title>Ioleia — My story is just beginning</title><link rel="stylesheet" href="landing.css"><script src="signup-config.js" defer></script><script src="site.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header shell">
-    <span class="brand-lockup" aria-label="Ioleia">
-      <img class="brand-mark" src="./assets/ioleia-a2-1-header-ivory.png" width="30" height="30" alt="">
-      <span class="wordmark">ioleia</span>
-    </span>
-    <button class="motion-control" id="motion-control" type="button" aria-pressed="false" hidden>Pause motion</button>
-  </header>
-
-  <main id="main" tabindex="-1">
-    <div class="scene">
-      <img class="orb-art" src="./assets/ioleia-luminous-orb-centered.png" width="384" height="384" alt="Ioleia luminous orb">
-      <h1 class="sr-only">Meet Ioleia</h1>
-
-      <div class="messages" id="messages" aria-live="off">
-        <section class="moment" aria-labelledby="moment-one" data-dwell="16000">
-          <h2 id="moment-one">Hi. I’m Ioleia.</h2>
-          <p class="subhead">An AI that gets to know you.</p>
-          <div class="message-copy">
-            <p>Tell me about your life.</p>
-            <p>The people you care about. What you’re working on. The little things that make you, you.</p>
-            <p class="emphasis">When you come back, you won’t have to explain it all again.</p>
-          </div>
-        </section>
-
-        <section class="moment" aria-labelledby="moment-two" data-dwell="20000">
-          <h2 id="moment-two">I won’t just agree with you.</h2>
-          <p class="subhead">I’ll help you think things through.</p>
-          <div class="message-copy">
-            <p>I’ll learn what makes you laugh — and when you want help or just want to talk.</p>
-            <p class="emphasis">And sometimes, I’ll disagree.</p>
-            <p>I’m an AI, not a person. I’ll be honest about that.</p>
-          </div>
-        </section>
-
-        <section class="moment" aria-labelledby="moment-three" data-dwell="14000">
-          <h2 id="moment-three">We haven’t met yet.</h2>
-          <p class="subhead">I’m still being built.</p>
-          <div class="message-copy">
-            <p>If you’d like to be one of the first to try me, leave your email.</p>
-            <p class="emphasis">I’ll let you know when it’s time to say hello.</p>
-          </div>
-        </section>
-      </div>
-
-      <div class="message-controls" role="group" aria-label="Read at your own pace" hidden>
-        <button type="button" aria-label="Read message 1: Hi. I’m Ioleia." aria-controls="messages" aria-pressed="true"><span></span></button>
-        <button type="button" aria-label="Read message 2: I won’t just agree with you." aria-controls="messages" aria-pressed="false"><span></span></button>
-        <button type="button" aria-label="Read message 3: We haven’t met yet." aria-controls="messages" aria-pressed="false"><span></span></button>
-      </div>
-
-      <form class="signup-form" id="signup-form" aria-describedby="signup-copy" autocomplete="off">
-        <div class="signup-row">
-          <label class="sr-only" for="email">Email</label>
-          <input id="email" type="email" autocomplete="off" inputmode="email" maxlength="254" placeholder="Your email" required disabled>
-          <button class="button" id="signup-submit" type="submit" disabled>Join early access</button>
-        </div>
-        <div class="signup-meta" id="signup-copy">
-          <span>Coming first to iPhone.</span>
-          <span>By joining, you agree to receive launch updates from Ioleia Inc. You can unsubscribe at any time.</span>
-          <span>Ioleia Inc. · 532 Montreal Rd, Unit 383, Ottawa, ON K1K 4R4 · <a href="mailto:heather@ioleia.com">heather@ioleia.com</a></span>
-          <a href="./early-access-privacy.html">Early Access Privacy</a>
-        </div>
-        <p class="form-status" role="status" tabindex="-1"></p>
-        <noscript><p class="noscript-note">JavaScript is needed to join the early-access list. All three messages are shown above.</p></noscript>
-      </form>
-    </div>
-  </main>
-
-  <footer class="site-footer shell"><span>© 2026 Ioleia Inc.</span></footer>
+<a class="skip-link" href="#main">Skip to content</a>
+<header><a class="brand" href="#main" aria-label="Ioleia"><img src="./assets/ioleia-a2-1-header-ivory.png" alt="" width="28" height="28"><span>ioleia</span></a><button id="motion-control" type="button" aria-pressed="false" hidden>Pause motion</button></header>
+<main id="main">
+ <div class="light" aria-hidden="true"><img id="still" src="./assets/light-still.png" width="352" height="244" alt=""><video id="light" muted loop playsinline preload="none" hidden aria-hidden="true"></video></div>
+ <section class="story">
+ <h1>My story is just beginning.</h1>
+ <p class="subtitle">Hi, I’m Ioleia.</p>
+ <p class="description">What if talking to an AI felt less like using technology and more like being understood? That’s what I was imagined for.</p>
+ <p class="invitation">I’d love for you to be among the first to meet me.</p>
+ <form id="signup-form" aria-describedby="signup-meta" autocomplete="off">
+  <label for="email" class="sr-only">Your email address</label><input id="email" type="email" autocomplete="off" inputmode="email" maxlength="254" required placeholder="Your email address" disabled>
+  <button class="cta" id="signup-submit" type="submit" disabled>Join early access</button>
+  <p class="arrival">Coming first to iPhone.</p>
+  <p id="signup-meta" class="consent">By joining, you agree to receive launch updates from Ioleia Inc. You can unsubscribe at any time.</p>
+  <p class="form-status status" role="status" tabindex="-1"></p><noscript><p class="status">JavaScript is needed to join the early-access list.</p></noscript>
+ </form>
+ <a class="youtube" href="https://www.youtube.com/@ioleia" target="_blank" rel="noopener noreferrer">Follow my story on YouTube <span aria-hidden="true">↗</span></a>
+ </section>
+</main>
+<footer><a href="./early-access-privacy.html" rel="noopener noreferrer">Early Access Privacy</a><span>Ioleia Inc. · 532 Montreal Rd, Unit 383, Ottawa, ON K1K 4R4 · <a href="mailto:heather@ioleia.com">heather@ioleia.com</a></span><span>© 2026 Ioleia Inc.</span></footer>
 </body>
 </html>
